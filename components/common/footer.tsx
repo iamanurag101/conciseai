@@ -27,7 +27,7 @@ export default function Footer(){
           <div className="text-left mb-4 lg:mb-0">
             <p className="text-md mb-2">Contact Info</p>
             {/* <p className="text-xs">1234 Street Name, City, State, 56789</p> */}
-            <a href={`mailto:iamanuragdey005@gmail.com?subject=Reaching%20out%20from%20Concise.ai`} className="text-sm no-underline hover:text-orange-500">Email: iamanuragdey@gmail.com</a>
+            <a href={`mailto:hello@byanurag.com?subject=Reaching%20out%20from%20Concise.ai`} className="text-sm no-underline hover:text-orange-500">Email: hello@byanurag.com</a>
             {/* <p className="text-xs">Phone: (123) 456-7890</p> */}
           </div>
 
